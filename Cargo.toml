@@ -34,7 +34,7 @@ serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
 clap = { version = "4.6", features = ["derive", "env", "wrap_help"] }
 # fallible_uint: ToSql/FromSql for u64 (absent without it in 0.42)
-rusqlite = { version = "0.42", features = ["bundled", "fallible_uint"] }
+rusqlite = { version = "0.43", features = ["bundled", "fallible_uint"] }
 indicatif = "0.18.6"
 tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt", "ansi", "env-filter", "std"] }
